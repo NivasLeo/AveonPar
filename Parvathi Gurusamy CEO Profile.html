@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mrs. Parvathi Gurusamy - CEO & Visionary Leader</title>
+    <style>
+        :root {
+            --primary: #d4af37;
+            --secondary: #c9a961;
+            --accent: #e8d5b7;
+            --dark: #0f1419;
+            --light: #1a1f2e;
+            --border: #2a3f5f;
+            --text-primary: #f5f5f5;
+            --text-secondary: #b0b8c1;
+            --dark-bg: #0a0e13;
+            --card-bg: #141b28;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-primary);
+            background: var(--dark-bg);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(15, 20, 25, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 20px rgba(212, 175, 55, 0.1);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #d4af37 0%, #e8d5b7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-weight: 500;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 70px;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0a0e13 0%, #141b28 50%, #1a2332 100%);
+            display: flex;
+            align-items: center;
+            padding: 3rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero-text .subtitle {
+            font-size: 1.5rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.75rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        .hero-image {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .profile-pic {
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #d4af37 0%, #c9a961 100%);
+            padding: 4px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 40px rgba(212, 175, 55, 0.3);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        /* Badges */
+        .badges {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: rgba(212, 175, 55, 0.15);
+            color: var(--primary);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        /* Stats Section */
+        .stats {
+            background: var(--dark-bg);
+            padding: 3rem 2rem;
+            text-align: center;
+            border-top: 1px solid var(--border);
+        }
+
+        .stats-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .stat-card {
+            padding: 2rem;
+            border-radius: 15px;
+            background: linear-gradient(135deg, #141b28 0%, #1a2332 100%);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+            border-color: var(--primary);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .stat-label {
+            color: var(--text-secondary);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 4rem 2rem;
+            background: var(--dark-bg);
+            border-top: 1px solid var(--border);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 3rem;
+            color: var(--primary);
+            text-shadow: 0 0 30px rgba(212, 175, 55, 0.2);
+        }
+
+        .services-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.25);
+            border-color: var(--primary);
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(212, 175, 55, 0.02) 100%);
+        }
+
+        .service-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: var(--primary);
+        }
+
+        .service-card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Expertise & Tech Section */
+        .expertise {
+            padding: 4rem 2rem;
+            background: var(--dark-bg);
+            border-top: 1px solid var(--border);
+        }
+
+        .expertise-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .expertise-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .expertise-col h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+        }
+
+        .tech-list, .skills-list {
+            list-style: none;
+        }
+
+        .tech-list li, .skills-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-secondary);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+        }
+
+        .tech-list li:before {
+            content: '▸';
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            font-weight: bold;
+        }
+
+        .skills-list li:before {
+            content: '✓';
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-right: 1rem;
+            font-weight: bold;
+        }
+
+        /* Awards Section */
+        .awards {
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, #0a0e13 0%, #141b28 100%);
+            border-top: 1px solid var(--border);
+        }
+
+        .awards-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .award-card {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-left: 4px solid var(--primary);
+        }
+
+        .award-card h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .award-card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* CSR Section */
+        .csr {
+            padding: 4rem 2rem;
+            background: var(--dark-bg);
+            border-top: 1px solid var(--border);
+        }
+
+        .csr-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .csr-item {
+            padding: 2rem;
+            background: var(--card-bg);
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-left: 4px solid var(--primary);
+        }
+
+        .csr-item h4 {
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 3rem 2rem;
+            background: linear-gradient(135deg, #0a0e13 0%, #141b28 100%);
+            color: white;
+            text-align: center;
+            border-top: 1px solid var(--border);
+        }
+
+        .contact-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .contact-item label {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .contact-item a {
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .contact-item a:hover {
+            color: var(--accent);
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: #050709;
+            color: rgba(255, 255, 255, 0.7);
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .profile-pic {
+                width: 250px;
+                height: 250px;
+                border-radius: 50%;
+            }
+
+            .expertise-columns {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .csr-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav ul {
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+        }
+
+        /* Animations */
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .service-card {
+            animation: slideInUp 0.6s ease-out forwards;
+        }
+
+        .service-card:nth-child(1) { animation-delay: 0.1s; }
+        .service-card:nth-child(2) { animation-delay: 0.2s; }
+        .service-card:nth-child(3) { animation-delay: 0.3s; }
+        .service-card:nth-child(4) { animation-delay: 0.4s; }
+        .service-card:nth-child(5) { animation-delay: 0.5s; }
+        .service-card:nth-child(6) { animation-delay: 0.6s; }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Parvathi Gurusamy</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Digital Transformation Leader</h1>
+                <p class="subtitle">Visionary Leadership in Digital Strategy & Business Innovation</p>
+                <p>A visionary leader shaping the future of enterprise technology and institutional transformation. Pioneering mission-critical platform evolution for enterprises, institutions, and government bodies. Strategic visionary on enterprise digital architecture, operational excellence, and technology governance across critical infrastructure and public services.</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#services" class="btn btn-secondary">View Services</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-pic">
+                    <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/0df46f88-63b4-4d44-bf53-b81fba2f87d9" alt="Mrs. Parvathi Gurusamy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Scale Section -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">2</div>
+                <div class="stat-label">Strategic Organizations</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Enterprise & Institutional Partners</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">60+</div>
+                <div class="stat-label">Technology Leadership Team Members</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">Years Transformational Leadership</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="services" id="about">
+        <h2 class="section-title">Executive Leadership Philosophy</h2>
+        <div style="max-width: 1200px; margin: 0 auto; text-align: center; font-size: 1.1rem; color: var(--text-secondary); line-height: 1.9; margin-bottom: 3rem;">
+            <p>With a distinctive foundation combining <strong>Food Systems Science and Information Architecture</strong>, Mrs. Parvathi brings uncommon perspective to enterprise technology strategy. This integrated background—spanning nutrition, operations, and governance—informs her approach to designing mission-critical systems that balance technical rigor with organizational resilience.</p>
+            <p style="margin-top: 1.5rem;">Over a decade of strategic leadership has positioned her at the intersection of <strong>institutional transformation, operational excellence, and technology governance</strong>. Her work spans education governance, healthcare systems modernization, government digital infrastructure, and complex supply chain architecture for multinational enterprises.</p>
+            <p style="margin-top: 1.5rem;">Currently steering dual organizations—<strong>Aveon Infotech</strong> (enterprise platform transformation) and <strong>iResponsive Solutions</strong> (strategic digital architecture)—she leads engagements with institutional decision-makers on transformation roadmaps, technology governance, and sustainable operational models.</p>
+        </div>
+    </section>
+
+    <!-- Executive Capabilities Section -->
+    <section class="services" id="services">
+        <h2 class="section-title">Executive Capabilities & Strategic Focus</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🏗️</div>
+                <h3>Enterprise Architecture</h3>
+                <p>Strategic design and governance of mission-critical platforms serving education systems, healthcare networks, government agencies, and multinational supply chains. Foundation for organizational scale and resilience.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎯</div>
+                <h3>Digital Governance Frameworks</h3>
+                <p>Institutional transformation roadmaps aligned with stakeholder requirements. Technology governance structures ensuring sustainability, compliance, and decision-making at scale.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">💼</div>
+                <h3>Operational Excellence</h3>
+                <p>End-to-end platform modernization for complex operational environments. Transformation strategy bridging legacy systems with contemporary architecture—for agencies, institutions, and enterprises.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔐</div>
+                <h3>Enterprise Integration & Security</h3>
+                <p>Secure, scalable integration architectures for critical infrastructure. Enterprise-grade security posture and compliance framework deployment across distributed institutional environments.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>Data Strategy & Intelligence</h3>
+                <p>Strategic data architecture for institutional decision-making. Data transformation, warehousing, and intelligence frameworks enabling government and enterprise leadership visibility and accountability.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🌐</div>
+                <h3>Technology Leadership & Advisory</h3>
+                <p>Senior-level strategic counsel on technology direction, capability building, and organizational transformation. Board-ready advisory on digital strategy, risk, and institutional impact.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Ecosystem & Domain Depth Section -->
+    <section class="expertise" id="expertise">
+        <div class="expertise-grid">
+            <h2 class="section-title" style="grid-column: 1/-1;">Enterprise Deployment Ecosystem</h2>
+            <div class="expertise-columns">
+                <div class="expertise-col">
+                    <h3>Infrastructure & Platform Partners</h3>
+                    <ul class="tech-list">
+                        <li>AWS (enterprise cloud infrastructure at scale)</li>
+                        <li>Microsoft Azure (government and institutional deployments)</li>
+                        <li>Koerber (enterprise operations and supply chain)</li>
+                        <li>Kibo-Commerce (retail and institutional commerce platforms)</li>
+                        <li>Advanced data warehousing and business intelligence</li>
+                        <li>Custom enterprise integration architecture</li>
+                    </ul>
+                </div>
+                <div class="expertise-col">
+                    <h3>Institutional & Critical Sectors</h3>
+                    <ul class="skills-list">
+                        <li>Government digital infrastructure and public services</li>
+                        <li>Education system modernization and governance</li>
+                        <li>Healthcare network architecture and interoperability</li>
+                        <li>Supply chain resilience and logistics optimization</li>
+                        <li>Airline and transportation operations</li>
+                        <li>Telecom infrastructure and data intelligence</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Institutional Recognition -->
+    <section class="awards" id="awards">
+        <h2 class="section-title">Institutional Recognition & Leadership</h2>
+        <div class="awards-grid">
+            <div class="award-card">
+                <h4>Government Digital Leadership</h4>
+                <p>Recognized by India's Ministry of Defence and Wellington Cantonment Board for designing and deploying advanced governance platforms. Impact: Modernized public institution infrastructure at scale.</p>
+            </div>
+            <div class="award-card">
+                <h4>Education System Transformation</h4>
+                <p>Institutional recognition from Bharathiar University and Madurai Kamaraj University for architecting digital examination ecosystems and educational governance frameworks serving thousands of institutions.</p>
+            </div>
+            <div class="award-card">
+                <h4>National Technology Innovation</h4>
+                <p>Commendation from Union Minister Shri. Nitin Jairam Gadkari (Ministry of Road Transport & Highways) for pioneering governance and operational platform innovation at institutional scale.</p>
+            </div>
+            <div class="award-card">
+                <h4>Educational Excellence Leadership</h4>
+                <p>Technology leadership award ("கணினி வித்தகர்") from Thavathiru Santhalinga Adigalar Arts and Tamil College for sustained contribution to education technology and institutional capability-building.</p>
+            </div>
+            <div class="award-card">
+                <h4>Strategic Advisory & Speaking</h4>
+                <p>Invited speaker and strategic advisor at national and international forums on digital governance, enterprise transformation, and technology leadership. Featured in government, institutional, and corporate platforms.</p>
+            </div>
+            <div class="award-card">
+                <h4>Institutional Transformation Track Record</h4>
+                <p>Proven leadership in delivering mission-critical transformations for complex, distributed institutional environments. Trusted advisor to boards, C-suites, and government decision-makers on technology strategy and governance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Impact & Nation-Building -->
+    <section class="csr" id="csr">
+        <h2 class="section-title">Technology for Public Good</h2>
+        <div class="csr-grid">
+            <div class="csr-item">
+                <h4>Education Infrastructure & Literacy</h4>
+                <p>Founded and operate educational institution in underserved communities to bridge literacy and opportunity gaps. Belief: Technology leadership carries responsibility for systemic educational access and community development.</p>
+            </div>
+            <div class="csr-item">
+                <h4>Public Safety Technology & Smart Cities</h4>
+                <p>Architected 'Police-E-Eye' platform for Coimbatore municipal authority—enabling real-time traffic violation monitoring and public safety intelligence at city scale. Demonstrates technology's role in civic governance and citizen protection.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategic Engagement Section -->
+    <section class="contact" id="contact">
+        <div class="contact-content">
+            <h2>Strategic Engagement</h2>
+            <p style="margin-bottom: 2rem; color: rgba(255, 255, 255, 0.8);">For institutional leadership, enterprise transformation, and strategic advisory conversations. Selective engagements on mission-critical initiatives.</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <label>Executive Office</label>
+                    <a href="tel:+918754006479">+91 8754006479</a>
+                </div>
+                <div class="contact-item">
+                    <label>Strategic Inquiries</label>
+                    <a href="mailto:ceo@aveoninfotech.com">ceo@aveoninfotech.com</a>
+                </div>
+            </div>
+            <a href="mailto:ceo@aveoninfotech.com" class="btn btn-primary">Discuss Transformation</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Mrs. Parvathi Gurusamy | CEO, Aveon Infotech Pvt Ltd | Founder, iResponsive Solutions</p>
+        <p style="margin-top: 0.5rem; font-size: 0.85rem;">Leading institutional transformation through enterprise architecture, technology governance, and strategic digital leadership</p>
+    </footer>
+</body>
+</html>
